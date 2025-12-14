@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Fruitago Aero</title>
+    <!-- pad vanaf HTML/ naar CSS/ -->
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <!-- Navigatie balk-->
+    <nav class="site-nav">
+    <div class="nav-container">
+        <!-- logo-->
+        <a href="index.html" class="logo">
+            <img src="../Assets/Images/logo-Picsart-BackgroundRemover.webp" alt="Fruitago Aero Logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="search-form">
+            <input type="text" placeholder="Zoeken...">
+            <button type="submit">Zoek</button>
+        </form>
+    </div>
+</nav>
+
+    <!-- Hero -->
+    <header class="hero" role="banner">
+        <div class="hero-inner">
+            <h1>Welkom bij Fruitago Aero!</h1>
+            <p>Unieke fruitige aero-collectibles voor liefhebbers van design en creativiteit.</p>
+            <p class="tagline">Unieke aesthetische producten geïnspireerd op Frutiger Aero, perfect voor jouw bureau of collectie.</p>
+            <a class="cta-button" href="shop.html">Bekijk de Shop</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Producten / artikelen -->
+        <section class="products container" aria-label="Aanbevolen producten">
+            <article class="product-card">
+                <h2>Artikel 1</h2>
+                <a href="mouse.html">
+                    <img src="../Assets/Images/item1.webp" alt="Fruitige desk-mouse" width="350" height="200">
+                </a>
+                <p>Fruitige desk-mouse met een aesthetische stijl.</p>
+                <a class="more-link" href="mouse.html">Meer info</a>
+            </article>
+
+            <article class="product-card">
+                <h2>Artikel 2</h2>
+                <a href="keychain.html">
+                    <img src="../Assets/Images/Item2.webp" alt="Aero keychain" width="350" height="200">
+                </a>
+                <p>Aero-inspiratie keychain.</p>
+                <a class="more-link" href="keychain.html">Meer info</a>
+            </article>
+
+            <article class="product-card">
+                <h2>Artikel 3</h2>
+                <a href="ruler.html">
+                    <img src="../Assets/Images/Item3.webp" alt="Compacte school meetlat" width="350" height="200">
+                </a>
+                <p>Compacte school meetlat.</p>
+                <a class="more-link" href="ruler.html">Meer info</a>
+            </article>
+        </section>
+
+        <!-- Over ons -->
+        <section class="about container" aria-label="Over Fruitago Aero">
+            <h2>Over Fruitago Aero</h2>
+            <p>
+                Fruitago Aero combineert kleurrijke fruitige designs met aerodynamische vormen.
+                Onze collectibles zijn ontworpen voor verzamelaars, gadget-liefhebbers
+                en iedereen die iets creatiefs en opvallends wil toevoegen aan zijn bureau of kamer.
+            </p>
+            <a class="more-link" href="about.html">Lees meer over ons</a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Fruitago Aero. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <!-- Kleine script om het jaar automatisch in te vullen -->
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

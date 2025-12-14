@@ -1,0 +1,423 @@
+.product-card {
+background: none; /* verwijdert de gradient/overlay */
+    border-radius: 20px;
+    padding: 22px 18px;
+    text-align: center;
+    border: 1px solid rgba(10, 23, 10, 0.379);
+    box-shadow:
+        inset 0 1px 0 rgba(5, 190, 196, 0.406),
+        0 8px 20px rgba(0, 0, 0, 0.532);
+    backdrop-filter: blur(6px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 naast elkaar */
+    gap: 30px;
+    justify-items: center;
+}
+
+.product-card {
+    width: 260px;
+}
+
+.product-card::before {
+    content: "";
+    display: block;
+    height: 1px;
+    background: rgba(58, 51, 51, 0.4);
+    margin-bottom: 10px;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    filter: saturate(1.1);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.product-card h3 {
+    color: #9Aff9a;
+    font-size: 1.05rem;
+    margin-bottom: 6px;
+}
+
+.product-card .price {
+    color: #9aff9a;
+    font-weight: bold;
+}
+
+/* De producten */
+.product-image.mouse {
+    background-image: url("../Assets/Images/item1.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.necklace {
+    background-image: url("../Assets/Images/item2.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+    .product-image.ruler {
+    background-image: url("../Assets/Images/item3.webp");
+    height: auto;
+     width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.tablelamp {
+    background-image: url("../Assets/Images/Item4.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.fishlamp {
+    background-image: url("../Assets/Images/Item5.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.lavalamp {
+    background-image: url("../Assets/Images/Item6.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.keychain {
+    background-image: url("../Assets/Images/Item7.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.stapler {
+    background-image: url("../Assets/Images/Item8.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.bag {
+    background-image: url("../Assets/Images/Item9.webp");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.mp3 {
+    background-image: url("../Assets/Images/Item10.jpg");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.plushie {
+    background-image: url("../Assets/Images/item11.jpg");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.product-image.bracelet {
+    background-image: url("../Assets/Images/item12.jpg");
+    height: auto;
+    width: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,0.35),
+        0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Eerste achtergrond (Hero) */
+.hero {
+    height: 100vh; /* vult het scherm */
+    background-image: url("../Assets/Images/AchtergrondPapBoot.jpg");
+    background-size: cover;
+    background-position: center top; /* focus op tekst */
+    background-attachment: fixed; /* parallax-effect bij scroll */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-text {
+    position: relative; /* boven overlay */
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+/* 2de achtergrond */
+html {
+    background-image: url("../Assets/Images/AchtergrondHome.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Tweede achtergrond komt te voorschijn wanneer scroll (Producten) */
+.products-section {
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0; /* ruimte rond om producten */
+}
+
+
+/* Container voor producten blijft hetzelfde */
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    justify-items: center;
+}
+
+/* Navigatiebalk */
+.site-nav {
+    background-color: rgba(20, 60, 20, 0.8); /* donkergroen + transparant */
+    border-radius: 15px;
+    padding: 10px 20px; /* dikker maken */
+    margin: 10px; /* optioneel afstand rondom */
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #eaffea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-form input {
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+/* De producten */
+.product-image.mouse {
+    background-image: url("../Assets/Images/item1.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.necklace {
+    background-image: url("../Assets/Images/item2.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+    .product-image.ruler {
+    background-image: url("../Assets/Images/item3.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.tablelamp {
+    background-image: url("../Assets/Images/Item4.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.fishlamp {
+    background-image: url("../Assets/Images/Item5.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.lavalamp {
+    background-image: url("../Assets/Images/Item6.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.keychain {
+    background-image: url("../Assets/Images/Item7.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.stapler {
+    background-image: url("../Assets/Images/Item8.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.bag {
+    background-image: url("../Assets/Images/Item9.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.mp3 {
+    background-image: url("../Assets/Images/Item10.jpg");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.plushie {
+    background-image: url("../Assets/Images/item11.jpg");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.product-image.bracelet {
+    background-image: url("../Assets/Images/item12.jpg");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+
+.product-card button.add-to-cart {
+    background: linear-gradient(135deg, #146014, #0a280a);
+    color: #eaffea;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px 18px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.product-card button.add-to-cart:hover {
+    background: linear-gradient(135deg, #0a280a, #146014);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}

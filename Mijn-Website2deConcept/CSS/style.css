@@ -1,0 +1,265 @@
+/* Algemene body styling (pad naar achtergrond relatief ten opzichte van CSS-bestand) */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* Achtergrond (controleer dat Assets/Images/AchtergrondHome.jpg bestaat) */
+body {
+    background-color: #c6e4b0;
+    background-image: url("../Assets/Images/AchtergrondGroen.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* Container: centreren en maximale breedte */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Navigatiebalk */
+.site-nav {
+    background-color: rgba(20, 60, 20, 0.8); /* donkergroen + transparant */
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgb(10, 40, 10));
+    border-radius: 15px;
+    padding: 10px 20px; /* dikker maken */
+    margin: 10px; /* optioneel afstand rondom */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.site-nav:hover {
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgba(20,60,20,0.8));
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ /* logo */
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #eaffea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.search-form input {
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 0.9rem;
+    background: rgba(255,255,255,0.85);
+}
+
+.search-form button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    background: linear-gradient(to bottom, #7ac246, #5e9b31);
+    color: #fff;
+
+    box-shadow: 0 4px 8px rgba(0,0,0,0.25);
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.search-form button:hover {
+    background: linear-gradient(to bottom, #8edc56, #6fb83a);
+    transform: translateY(-1px);
+}
+
+.search-form button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Hero */
+.hero {
+    padding: 60px 0;
+    color: #fff;
+    text-align: center;
+    background: rgba(0,0,0,0.25); /* subtiele overlay voor leesbaarheid */
+}
+
+.hero-text .tagline {
+    font-size: 1rem;
+    color: #e0ffe0;
+    margin-top: 10px;
+}
+
+.hero-inner {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+.hero h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2rem;
+}
+.hero p {
+    margin: 0 0 18px 0;
+    font-size: 1.1rem;
+}
+.cta-button {
+    display: inline-block;
+    background-color: #7ac246;
+    color: #fff;
+    padding: 10px 18px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+}
+.cta-button:hover {
+    background-color: #5e9b31;
+}
+
+/* Product grid (responsive) */
+.product-card {
+ flex: 0 0 32%;
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgb(14, 63, 14));
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.546);
+    text-align: center;
+}
+
+.products {
+    margin-top: 60px;
+    padding: 40px 30px;
+    background: rgba(33, 102, 20, 0.25);
+    border-radius: 25px;
+}
+
+
+.products.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;              /* ruimte tussen kaarten */
+    justify-content: flex-start; /* of space-between, maar flex-start werkt beter hier */
+}
+
+.products.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 1.9rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #eaffea;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 28px rgba(0,0,0,0.45);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.product-card p {
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.more-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 20px;
+    color: #eaffea;
+    font-size: 0.9rem;
+}
+.more-link:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* Footer (sticky behavior via flex in body niet nodig hier; page content is tall enough) */
+.site-footer {
+    background-color: rgba(34,34,34,0.95);
+    color: #fff;
+    text-align: center;
+    padding: 16px 0;
+}
+
+/* Kleine toegankelijkheids-klasse */
+.visually-hidden {
+    position: absolute !important;
+    height: 1px; width: 1px;
+    overflow: hidden;
+    clip: rect(1px, 1px, 1px, 1px);
+    white-space: nowrap;
+}
+
+/* Responsiveness: kleine schermen */
+@media (max-width: 600px) {
+    .hero h1 { font-size: 1.6rem; }
+    #search-input { width: 180px; }
+    .site-nav ul { flex-wrap: wrap; gap: 10px; }
+}
+
+
+/* Over ons */
+.about {
+    margin-top: 60px;
+    padding: 40px 30px;
+    background: rgba(33, 102, 20, 0.25);
+    border-radius: 25px;
+    color: #eaffea;
+}
+
+.about h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+.about p {
+    line-height: 1.6;
+    font-size: 1rem;
+    text-align: center;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoekresultaten | Fruitago Aero</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/search.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="site-nav" aria-label="Hoofdmenu">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Zoekbalk -->
+        <section class="search-bar container">
+            <input type="text" id="search-input" placeholder="Zoek je product...">
+            <button id="search-button">Zoek</button>
+        </section>
+
+        <!-- Resultaten -->
+        <section class="search-results container">
+            <h2>Zoekresultaten</h2>
+            <div class="products">
+                <article class="product-card">
+                    <a href="mouse.html"><img src="../Assets/Images/item1.webp" alt="Fruitige Desk-Mouse"></a>
+                    <h3>Fruitige Desk-Mouse</h3>
+                    <p>Kleine, kleurrijke en ergonomische mouse.</p>
+                    <p class="price">€6,99</p>
+                </article>
+
+                <article class="product-card">
+                    <a href="keychain.html"><img src="../Assets/Images/Item2.webp" alt="Aero Keychain"></a>
+                    <h3>Aero Keychain</h3>
+                    <p>Unieke sleutelhanger geïnspireerd op aerodynamica.</p>
+                    <p class="price">€7,99</p>
+                </article>
+
+                <article class="product-card">
+                    <a href="ruler.html"><img src="../Assets/Images/Item3.webp" alt="Compacte Meetlat"></a>
+                    <h3>Compacte Meetlat</h3>
+                    <p>Handige meetlat voor school of bureau.</p>
+                    <p class="price">€4,99</p>
+                </article>
+                
+                <!-- Extra resultaten kunnen toegevoegd worden -->
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Fruitago Aero. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

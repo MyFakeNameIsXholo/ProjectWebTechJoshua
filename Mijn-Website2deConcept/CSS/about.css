@@ -1,0 +1,114 @@
+body.About {
+    background-image: url("../Assets/Images/AchtergrondPapBoot.jpg");
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;  /* lichte achtergrondkleur */
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    border: 1px solid black;
+}
+
+/* Container voor alle content */
+body.About h1, body.About p {
+    max-width: 900px;       /* leestekst blijft overzichtelijk */
+    margin: 20px auto;      /* centreren horizontaal */
+    padding: 0 15px;        /* beetje ruimte aan de zijkanten */
+}
+
+/* Titels */
+body.About h1 {
+    font-size: 2rem;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Paragrafen */
+body.About p {
+    font-size: 1rem;
+    text-align: justify;    /* mooi uitgelijnd */
+    margin-bottom: 25px;
+}
+
+/* Navigatiebalk */
+.site-nav {
+    background-color: rgba(20, 60, 20, 0.8); /* donkergroen + transparant */
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgb(10, 40, 10));
+    border-radius: 15px;
+    padding: 10px 20px; /* dikker maken */
+    margin: 10px; /* optioneel afstand rondom */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.site-nav:hover {
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgba(20,60,20,0.8));
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* logo */
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #eaffea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* de content box waar mijn tekst in moet */
+.content-box {
+    background: linear-gradient(
+        to bottom, 
+        rgba(10, 40, 10, 0.527),   /* bovenste licht transparant */
+        rgba(1, 42, 1, 0.753)      /* onderste iets donkerder maar niet volledig */
+    );
+    padding: 20px 30px;
+    margin: 30px auto;
+    max-width: 800px;
+    border-radius: 30px;
+}
+
+.content-box h1, .content-box h2 {
+    margin-top: 0;
+}
+
+.content-box p, .content-box ul {
+    line-height: 1.6;
+}
+
+.content-box ul li {
+    margin-bottom: 5px;
+}
+
+.content-box,
+.content-box h1,
+.content-box h2,
+.content-box p,
+.content-box li {
+    color: #ffffff;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+    body.About h1 {
+        font-size: 1.6rem;
+    }
+
+    body.About p {
+        font-size: 0.95rem;
+    }
+}
+
+

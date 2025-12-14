@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruitago Aero Shop</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/shop.css">
+</head>
+<body>
+    <!-- Navigatie balk-->
+    <nav class="site-nav">
+    <div class="nav-container">
+        <a href="index.html" class="logo">
+            <img src="../Assets/Images/logo-Picsart-BackgroundRemover.webp" alt="Logo" class="logo">
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="shop-layout">
+
+        <!-- Wishlist -->
+        <aside class="wishlist">
+            <h2>Wishlist</h2>
+        </aside>
+
+        <section class="shop-header">
+            <h1>Onze Collectibles</h1> 
+            <p>Bekijk ons volledige assortiment van Fruitago Aero producten.</p> 
+            <h2>Producten</h2> 
+        </section> 
+            <section class="products container" aria-label="Productoverzicht">
+            <!-- product 1 --> 
+            <article class="product-card">
+                <div class="product-image mouse"></div>
+                <h3>Fruitiger Desk-Mouse</h3>
+                <p>Kleine, kleurrijke en ergonomische mouse voor jouw bureau.</p>
+                <p class="price">€19,99</p>
+                <button>In winkelmandje</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image keychain"></div>
+                <h3>Aero Keychain</h3>
+                <p>Unieke sleutelhanger geïnspireerd op aerodynamica.</p>
+                <p class="price">€7,99</p>
+                <button>In winkelmandje</button>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image ruler"></div>
+                <h3>Compacte Meetlat</h3>
+                <p>Handige meetlat voor school of bureau, klein en stijlvol.</p>
+                <p class="price">€4,99</p>
+                <button>In winkelmandje</button>
+            </article>
+
+             <article class="product-card">
+                   <div class="product-image stapler"></div>
+                    <h3>Nietjesmachine</h3>
+                    <p>Handige en duurzame nietjesmachine, ideaal voor op kantoor of thuis.</p>
+                    <p class="price">€6,99</p>
+                    <button>In winkelmandje</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image plushie"></div>
+                    <h3>Plushie</h3>
+                    <p>Schattige en zachte plushie walvis, perfect om mee te knuffelen of als decoratie.</p>
+                    <p class="price">€6,99</p>
+                    <button>In winkelmandje</button>
+                </article>
+
+                 <article class="product-card">
+                    <div class="product-image lavalamp"></div>
+                    <h3>Lava Lamp</h3>
+                    <p>Stijlvolle lava lamp die je kamer tot leven brengt. 
+                        Met vloeiende kleuren en hypnotiserende bewegingen creëert hij een gezellige en relaxte sfeer.</p>
+                    <p class="price">€6,99</p>
+                    <button>In winkelmandje</button>
+                </article>
+            </section>
+ 
+
+    <!-- Shopping cart -->
+        <aside class="shopping-cart">
+            <h2>Winkelmandje</h2>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Fruitago Aero. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+
+    <script src="../JS/shop.js"></script>
+</body>
+</html>

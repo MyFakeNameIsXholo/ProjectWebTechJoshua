@@ -1,0 +1,204 @@
+body.contact {
+    font-family: Arial, sans-serif;
+    background-color: #071d03; /* lichte achtergrondkleur */
+    color: #2380cb97;
+    margin: 0;
+    padding: 0;
+    background-image: url("../Assets/Images/AchtergrondPapBoot.jpg");
+    background-size: cover;       /* Vult het hele scherm */
+    background-position: center;  /* Mooi gecentreerd */
+    background-repeat: no-repeat; /* Niet herhalen */
+    min-height: 100vh;
+}
+
+/* Contact pagina container */
+.contact-container {
+    display: flex;
+    flex-direction: column; /* mobile-first: formulier boven kaart */
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Formulier styling */
+.contact-form {
+    background: rgba(9, 52, 4, 0.85);
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    color: #eaffea;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 2rem;
+    color: #9aff9a;
+}
+
+.contact-form label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* Submit knop */
+.contact-form button {
+    background: linear-gradient(135deg, #146014, #0a280a);
+    color: #eaffea;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    padding: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+    background: linear-gradient(135deg, #0a280a, #146014);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Kaart placeholder styling */
+.contact-map {
+    background: rgba(20, 60, 20, 0.5);
+    height: 300px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eaffea;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+/* Desktop layout vanaf 900px breedte */
+@media (min-width: 900px) {
+    .contact-container {
+        flex-direction: row; /* formulier en kaart naast elkaar */
+        gap: 30px;
+    }
+
+    .contact-form, .contact-map {
+        flex: 1; /* beide nemen evenveel ruimte */
+    }
+}
+
+
+.content-box {
+    background: rgba(9, 52, 4, 0.811); /* semi-transparent black box */
+    padding: 20px 30px;
+    margin: 30px auto;
+    max-width: 850px;
+    border-radius: 80px;
+}
+
+.content-box h1, .content-box h2 {
+    margin-top: 0;
+}
+
+.content-box p, .content-box ul {
+    line-height: 1.6;
+}
+
+.content-box ul li {
+    margin-bottom: 5px;
+}
+
+
+
+/* Main placeholder */
+main {
+    min-height: 300px; /* ruimte voor toekomstige content */
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 60px; /* definieer hoogte expliciet */
+    background-color:rgba(9, 52, 4, 0.445);
+    color: #fff;
+    text-align: center;
+    line-height: 60px; /* verticaal centreren van tekst */
+    z-index: 999;
+}
+
+/* Navigatiebalk */
+.site-nav {
+    background-color: rgba(20, 60, 20, 0.8); /* donkergroen + transparant */
+    border-radius: 15px;
+    padding: 10px 20px; /* dikker maken */
+    margin: 10px; /* optioneel afstand rondom */
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #eaffea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.search-form input {
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+.contact-map {
+    background: rgba(20, 60, 20, 0.5); /* fallback kleur */
+    flex: 1;
+    height: 300px; /* hoogte van de doos */
+    border-radius: 30px;
+    overflow: hidden; /* zorgt dat de kaart niet buiten de doos valt */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #eaffea;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+#map {
+    width: 100%;
+    height: 300px;
+    border-radius: 30px;
+}

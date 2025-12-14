@@ -1,0 +1,222 @@
+/* Navigatiebalk */
+.site-nav {
+    background-color: rgba(20, 60, 20, 0.8); /* donkergroen + transparant */
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgb(10, 40, 10));
+    border-radius: 15px;
+    padding: 10px 20px; 
+    margin: 10px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.site-nav:hover {
+    background: linear-gradient(to bottom, rgba(240, 250, 230, 0), rgba(20,60,20,0.8));
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #eaffea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SHOP LAYOUT */
+.shop-layout {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+.shop-layout aside {
+    width: 20%;
+    background: rgba(20, 60, 20, 0.1); /* lichte transparantie */
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Shop content (product cards) */
+.shop-content {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Productcards */
+.product-card {
+    background: rgba(248, 255, 248, 0.9); /* licht transparant */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    padding: 15px; /* eerder 20px, compacter */
+}
+
+.product-card img {
+    border-radius: 10px;
+    margin-bottom: 8px; /* eerder 10px */
+}
+
+.product-card h3 {
+    margin-bottom: 5px; /* extra ruimte verminderen */
+}
+
+.product-card p {
+    margin-bottom: 8px; /* korter tussen beschrijving en prijs */
+}
+
+.product-card .price {
+    margin-bottom: 10px; /* afstand naar knop verkleinen */
+}
+
+.product-card button {
+    background: linear-gradient(135deg, #146014, #0a280a);
+    color: #eaffea;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px 18px; /* iets smaller/compacter */
+    margin-top: 8px;    /* minder verticale ruimte */
+}
+
+.product-card button:hover {
+    background: linear-gradient(135deg, #0a280a, #146014);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+
+/* per product images */
+.product-image.mouse {
+    background-image: url("../Assets/Images/item1.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.necklace {
+    background-image: url("../Assets/Images/item2.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.ruler {
+    background-image: url("../Assets/Images/item3.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.keychain {
+    background-image: url("../Assets/Images/Item7.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.stapler {
+    background-image: url("../Assets/Images/Item8.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.plushie {
+    background-image: url("../Assets/Images/item11.jpg");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+.product-image.lavalamp {
+    background-image: url("../Assets/Images/Item6.webp");
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+
+
+
+/* Wishlist en Winkelmandje */
+.wishlist, .shopping-cart {
+    background: rgba(224, 247, 224, 0.7); /* transparante lichte groene tint */
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: 'Verdana', sans-serif;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.wishlist:hover, .shopping-cart:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.wishlist h2, .shopping-cart h2 {
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    color: #114411;
+    border-bottom: 2px solid #146014;
+    padding-bottom: 5px;
+}
+
+/* Header shop */
+.shop-header {
+    text-align: center;
+    background: rgba(230, 255, 230, 0.838); /* lichte transparantie */
+    padding: 35px 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    margin-bottom: 30px;
+}
+
+.shop-header h1 {
+    font-family: 'Arial Black', sans-serif;
+    color: #114411;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.shop-header p {
+    font-family: 'Verdana', sans-serif;
+    color: #336633;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.shop-header h2 {
+    font-family: 'Arial', sans-serif;
+    color: #114411;
+    font-size: 1.8em;
+    border-bottom: 3px solid #114411;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
