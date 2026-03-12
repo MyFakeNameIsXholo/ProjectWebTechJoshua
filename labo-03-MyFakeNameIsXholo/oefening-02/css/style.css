@@ -1,0 +1,12 @@
+h1 {
+    color : red 
+}
+
+h2 {
+    color : red
+}
+
+img {
+  outline: 2px solid orange; /* Sets a white outline with 5px thickness */
+  outline-offset: 2px;     /* Adds space between the image and the outline */
+}

@@ -1,0 +1,21 @@
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: brown;
+    font-size: 20px;
+}
+
+h4 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: brown;
+    font-size: 20px;
+}
+
+body p.caption {
+    font-family: cursive;
+    font-size: 11px;
+    font-style: italic;
+}
+
+img {
+	max-width: 250px;
+}

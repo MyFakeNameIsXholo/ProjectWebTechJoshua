@@ -1,0 +1,50 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: rgb(177, 171, 171);
+  color: rgb(255, 255, 255);
+  padding-bottom: 100px;
+}
+
+h1 {
+  color: rgb(152, 145, 145);
+  border: 2px;
+  padding: 15px;
+  padding-bottom: 5px;
+  background-color: rgba(204, 204, 204, 0.781);
+  height: 60px;
+  width: 1500px;
+  text-align: left;
+  margin-left: 10px;
+}
+
+body p {
+  color: white;
+  text-align: left;
+  margin-left: 10px;
+}
+
+
+p:nth-of-type(1) { background-color: rgb(20, 152, 235); } /* 14.0 VERY ALKALINE */
+p:nth-of-type(2) { background-color: rgb(37, 156, 231); }
+p:nth-of-type(3) { background-color: rgb(51, 162, 230); }
+p:nth-of-type(4) { background-color: rgb(72, 171, 233); }
+p:nth-of-type(5) { background-color: rgb(93, 180, 234); }
+p:nth-of-type(6) { background-color: rgb(111, 188, 236); }
+p:nth-of-type(7) { background-color: rgb(135, 196, 234); }
+p:nth-of-type(8) { background-color: rgb(26, 179, 133); } /* 7.0 NEUTRAL */
+p:nth-of-type(9) { background-color: pink; }
+p:nth-of-type(10){ background-color: rgb(255, 160, 176); }
+p:nth-of-type(11){ background-color: rgb(255, 134, 154); }
+p:nth-of-type(12){ background-color: rgb(254, 119, 141); }
+p:nth-of-type(13){ background-color: rgb(255, 101, 126); }
+p:nth-of-type(14){ background-color: rgb(254, 87, 115); }
+p:nth-of-type(15){ background-color: rgb(240, 71, 99); } /* 0.0 VERY ACIDIC */
+
+
+p {
+  margin: 0;
+  padding: 8px;
+  color: black;
+  font-weight: bold;
+}
